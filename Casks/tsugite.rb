@@ -1,6 +1,6 @@
 cask "tsugite" do
-  version "0.29.0"
-  sha256 "5b258cd0421ed4234b0ad7b6794a80ed5e4cb201503b11862c8f8d2f758c4990"
+  version "0.30.0"
+  sha256 "05be34e3601cb34068b3290fc7a3d5d603784c71121a5b97b4cba781f369c749"
 
   url "https://github.com/justyns/tsugite/releases/download/v#{version}/Tsugite-#{version}-arm64-mac.zip"
   name "Tsugite"
